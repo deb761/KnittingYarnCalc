@@ -8,7 +8,7 @@
 
 import Foundation
 
-protocol DimensionProtocol {
+protocol DimensionProtocol: AnyObject {
     var name:String { get }
     var units:[String] { get }
     var unitIndex:Int { get set }

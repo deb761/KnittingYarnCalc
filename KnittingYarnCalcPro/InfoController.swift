@@ -1,38 +1,8 @@
-//
-//  InfoController.swift
-//  YarnRequirements
-//
-//  Created by Deb on 5/23/16.
-//  Copyright © 2016 The Inquisitive Introvert. All rights reserved.
-//
-
 import UIKit
 
-class InfoController: UIViewController {
-
-    override func viewDidLoad() {
-        super.viewDidLoad()
-
-        // Do any additional setup after loading the view.
+final class InfoController: UIViewController {
+    @IBAction func touchedIcon8(_ sender: Any) {
+        guard let url = URL(string: "https://icons8.com/") else { return }
+        UIApplication.shared.open(url)
     }
-
-    override func didReceiveMemoryWarning() {
-        super.didReceiveMemoryWarning()
-        // Dispose of any resources that can be recreated.
-    }
-    
-    @IBAction func touchedIcon8(_ sender: AnyObject) {
-        UIApplication.shared.open(URL(string:"http://www.icon8.com/")!)
-    }
-
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepareForSegue(segue: UIStoryboardSegue, sender: AnyObject?) {
-        // Get the new view controller using segue.destinationViewController.
-        // Pass the selected object to the new view controller.
-    }
-    */
-
 }
