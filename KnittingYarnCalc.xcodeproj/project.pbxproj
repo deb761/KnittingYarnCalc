@@ -440,7 +440,6 @@
 					};
 					87DABA9A1CE7EBF4009DD3B1 = {
 						CreatedOnToolsVersion = 7.3.1;
-						DevelopmentTeam = XZ8NRDZGBL;
 						LastSwiftMigration = 1120;
 					};
 					87F4CCF722C7F3DC0066B7C3 = {
@@ -829,6 +828,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 13;
+				DEVELOPMENT_TEAM = THY96DZW58;
 				INFOPLIST_FILE = "$(SRCROOT)/KnittingYarnCalcPro/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -837,7 +837,7 @@
 				);
 				MARKETING_VERSION = 1.3;
 				ONLY_ACTIVE_ARCH = NO;
-				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.YarnRequirements;
+				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.Yarn;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
@@ -853,6 +853,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 13;
+				DEVELOPMENT_TEAM = THY96DZW58;
 				INFOPLIST_FILE = "$(SRCROOT)/KnittingYarnCalcPro/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -860,7 +861,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.3;
-				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.YarnRequirements;
+				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.Yarn;
 				PRODUCT_NAME = "KnittingYarnCalc Pro";
 				PROVISIONING_PROFILE = "";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;

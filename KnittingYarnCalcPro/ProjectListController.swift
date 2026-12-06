@@ -54,8 +54,15 @@ final class ProjectListController: UICollectionViewController, UICollectionViewD
         CGSize(width: 108, height: 156)
     }
 
-    override func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
-        let project = projects[indexPath.item]
-        project.controller.project = project
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        guard
+            segue.identifier == "ShowProject",
+            let cell = sender as? ProjectCell,
+            let controller = segue.destination as? ProjectController
+        else {
+            return
+        }
+
+        controller.project = cell.project
     }
 }
