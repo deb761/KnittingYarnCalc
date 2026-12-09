@@ -3,49 +3,10 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		55882010E0B544B000FC40E7 /* Pods_KnittingYarnCalc.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CFB5448BB4F8C5F93F0CA7FF /* Pods_KnittingYarnCalc.framework */; };
-		87082A4B224730B600D0E93C /* UserDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 873A8CE01D46876800B3B287 /* UserDefaults.swift */; };
-		87082A4D224730B600D0E93C /* WeightsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DABAA21CE7EBF4009DD3B1 /* WeightsController.swift */; };
-		87082A56224730B600D0E93C /* Socks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E536DD1CFBFB6E00BE9735 /* Socks.swift */; };
-		87082A57224730B600D0E93C /* Hat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E536DA1CFBF9EE00BE9735 /* Hat.swift */; };
-		87082A58224730B600D0E93C /* ProjectCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87A23A6C1CED3E2200E03F1F /* ProjectCell.swift */; };
-		87082A59224730B600D0E93C /* YarnWeight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DABAD01CE821D1009DD3B1 /* YarnWeight.swift */; };
-		87082A5A224730B600D0E93C /* WeightCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DABACE1CE7F7B1009DD3B1 /* WeightCell.swift */; };
-		87082A5B224730B600D0E93C /* KnittingNeedles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87660B7E1D774AF000975E3B /* KnittingNeedles.swift */; };
-		87082A5C224730B600D0E93C /* Mittens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8763AA721CF2AF3300E1B003 /* Mittens.swift */; };
-		87082A5D224730B600D0E93C /* Scarf.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E536D21CFBECA100BE9735 /* Scarf.swift */; };
-		87082A60224730B600D0E93C /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87D078EB1D58EB0400DFBC11 /* Colors.swift */; };
-		87082A61224730B600D0E93C /* Sweater.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8763AA741CF2B90000E1B003 /* Sweater.swift */; };
-		87082A62224730B600D0E93C /* ProjectListController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87A23A6A1CED1A4A00E03F1F /* ProjectListController.swift */; };
-		87082A64224730B600D0E93C /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8763AA701CF2A8DD00E1B003 /* Project.swift */; };
-		87082A66224730B600D0E93C /* InfoController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8763AA7E1CF2F6E800E1B003 /* InfoController.swift */; };
-		87082A68224730B600D0E93C /* Vest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E536D61CFBF79E00BE9735 /* Vest.swift */; };
-		87082A6B224730B600D0E93C /* Scarf-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA6D1D6B901300AAA422 /* Scarf-si.plist */; };
-		87082A6C224730B600D0E93C /* Mittens-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA4B1D6B8A0700AAA422 /* Mittens-si.plist */; };
-		87082A6D224730B600D0E93C /* Blanket-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA631D6B8E4200AAA422 /* Blanket-si.plist */; };
-		87082A6E224730B600D0E93C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 87DABAA91CE7EBF4009DD3B1 /* LaunchScreen.storyboard */; };
-		87082A6F224730B600D0E93C /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA481D67C9B800AAA422 /* InfoPlist.strings */; };
-		87082A70224730B600D0E93C /* Gloves-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA611D6B8DAA00AAA422 /* Gloves-si.plist */; };
-		87082A71224730B600D0E93C /* Scarf-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA4C1D6B8A0700AAA422 /* Scarf-im.plist */; };
-		87082A72224730B600D0E93C /* Socks-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA4D1D6B8A0700AAA422 /* Socks-im.plist */; };
-		87082A73224730B600D0E93C /* Vest-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA501D6B8A0700AAA422 /* Vest-si.plist */; };
-		87082A75224730B600D0E93C /* Sweater-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA5D1D6B8CE600AAA422 /* Sweater-im.plist */; };
-		87082A76224730B600D0E93C /* Tam-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA691D6B8F9100AAA422 /* Tam-im.plist */; };
-		87082A77224730B600D0E93C /* YarnWeight.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87660B7C1D77424800975E3B /* YarnWeight.plist */; };
-		87082A78224730B600D0E93C /* Toque-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA4F1D6B8A0700AAA422 /* Toque-im.plist */; };
-		87082A79224730B600D0E93C /* Blanket-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA511D6B8A0700AAA422 /* Blanket-im.plist */; };
-		87082A7A224730B600D0E93C /* Sweater-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA531D6B8A0700AAA422 /* Sweater-si.plist */; };
-		87082A7B224730B600D0E93C /* Vest-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA651D6B8EDE00AAA422 /* Vest-im.plist */; };
-		87082A7D224730B600D0E93C /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA3E1D67C8FC00AAA422 /* Localizable.strings */; };
-		87082A7E224730B600D0E93C /* Socks-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA6F1D6B94C700AAA422 /* Socks-si.plist */; };
-		87082A7F224730B600D0E93C /* Tam-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA4E1D6B8A0700AAA422 /* Tam-si.plist */; };
-		87082A81224730B600D0E93C /* Toque-si.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA701D6B94C700AAA422 /* Toque-si.plist */; };
-		87082A82224730B600D0E93C /* Gloves-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA521D6B8A0700AAA422 /* Gloves-im.plist */; };
-		87082A83224730B600D0E93C /* Mittens-im.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87EFFA711D6B94C700AAA422 /* Mittens-im.plist */; };
 		8726BB3122C92F1B00C79210 /* BlanketTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8726BB2D22C92F0500C79210 /* BlanketTests.swift */; };
 		8726BB3222C92F1F00C79210 /* GlovesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8726BB2B22C92F0400C79210 /* GlovesTests.swift */; };
 		8726BB3B22C92F2800C79210 /* MittensTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8726BB2222C92F0400C79210 /* MittensTests.swift */; };
@@ -56,17 +17,13 @@
 		8726BB4022C92F2800C79210 /* TamTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8726BB2622C92F0400C79210 /* TamTests.swift */; };
 		8726BB4122C92F2800C79210 /* ToqueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8726BB2322C92F0400C79210 /* ToqueTests.swift */; };
 		8726BB4222C92F2800C79210 /* VestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8726BB2022C92F0400C79210 /* VestTests.swift */; };
+		8734CE9D30BC015F0016D9A7 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8734CE9C30BC015F0016D9A7 /* SceneDelegate.swift */; };
 		873A8CE11D46876800B3B287 /* UserDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 873A8CE01D46876800B3B287 /* UserDefaults.swift */; };
-		873E23E822C7E91F006345E6 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 873E23E622C7E91F006345E6 /* GoogleService-Info.plist */; };
-		873F64092247CC4A0090D727 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 873F64082247CC4A0090D727 /* AppDelegate.swift */; };
-		873F640B2247D5D90090D727 /* AdController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 873F640A2247D5D90090D727 /* AdController.swift */; };
 		8763AA711CF2A8DD00E1B003 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8763AA701CF2A8DD00E1B003 /* Project.swift */; };
 		8763AA731CF2AF3300E1B003 /* Mittens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8763AA721CF2AF3300E1B003 /* Mittens.swift */; };
 		8763AA751CF2B90000E1B003 /* Sweater.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8763AA741CF2B90000E1B003 /* Sweater.swift */; };
 		8763AA7F1CF2F6E800E1B003 /* InfoController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8763AA7E1CF2F6E800E1B003 /* InfoController.swift */; };
 		87660B7F1D774AF000975E3B /* KnittingNeedles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87660B7E1D774AF000975E3B /* KnittingNeedles.swift */; };
-		8769C0CB22C7AF6D000C2BCC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 87DABAA71CE7EBF4009DD3B1 /* Assets.xcassets */; };
-		879F0CED248250BE00515AEE /* Free.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 879F0CEF248250BE00515AEE /* Free.storyboard */; };
 		87A23A6B1CED1A4A00E03F1F /* ProjectListController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87A23A6A1CED1A4A00E03F1F /* ProjectListController.swift */; };
 		87A23A6D1CED3E2200E03F1F /* ProjectCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87A23A6C1CED3E2200E03F1F /* ProjectCell.swift */; };
 		87A902022393372900399A92 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 87DABAA71CE7EBF4009DD3B1 /* Assets.xcassets */; };
@@ -94,16 +51,10 @@
 		87A902182393377A00399A92 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 87DABAA41CE7EBF4009DD3B1 /* Main.storyboard */; };
 		87A9021A2393377A00399A92 /* YarnWeight.plist in Resources */ = {isa = PBXBuildFile; fileRef = 87660B7C1D77424800975E3B /* YarnWeight.plist */; };
 		87C8D8B322AD5E7F0074C673 /* ProjectController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8B222AD5E7F0074C673 /* ProjectController.swift */; };
-		87C8D8B422AD5E7F0074C673 /* ProjectController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8B222AD5E7F0074C673 /* ProjectController.swift */; };
 		87C8D8B622AD69080074C673 /* DimensionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8B522AD69080074C673 /* DimensionCell.swift */; };
-		87C8D8B722AD69080074C673 /* DimensionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8B522AD69080074C673 /* DimensionCell.swift */; };
 		87C8D8B922AD692E0074C673 /* NameImageCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8B822AD692E0074C673 /* NameImageCell.swift */; };
-		87C8D8BA22AD692E0074C673 /* NameImageCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8B822AD692E0074C673 /* NameImageCell.swift */; };
 		87C8D8BF22AD91950074C673 /* Dimension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8BE22AD91950074C673 /* Dimension.swift */; };
-		87C8D8C022AD91950074C673 /* Dimension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8BE22AD91950074C673 /* Dimension.swift */; };
 		87C8D8C222C2F24F0074C673 /* BallsDimension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8C122C2F24F0074C673 /* BallsDimension.swift */; };
-		87C8D8C322C2F24F0074C673 /* BallsDimension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C8D8C122C2F24F0074C673 /* BallsDimension.swift */; };
-		87CF40A022A4B17A005C38D9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 87DABAA41CE7EBF4009DD3B1 /* Main.storyboard */; };
 		87D078EC1D58EB0400DFBC11 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87D078EB1D58EB0400DFBC11 /* Colors.swift */; };
 		87DABA9F1CE7EBF4009DD3B1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DABA9E1CE7EBF4009DD3B1 /* AppDelegate.swift */; };
 		87DABAA31CE7EBF4009DD3B1 /* WeightsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DABAA21CE7EBF4009DD3B1 /* WeightsController.swift */; };
@@ -134,25 +85,8 @@
 		};
 /* End PBXContainerItemProxy section */
 
-/* Begin PBXCopyFilesBuildPhase section */
-		8700E7882391FF18001FA66C /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
-		13672F31DFCF8CC609D1A601 /* Pods-KnittingYarnCalc.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KnittingYarnCalc.release.xcconfig"; path = "Target Support Files/Pods-KnittingYarnCalc/Pods-KnittingYarnCalc.release.xcconfig"; sourceTree = "<group>"; };
-		46AE4BBCA9F5EF511EB39F5D /* Pods-KnittingYarnCalcPro.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KnittingYarnCalcPro.debug.xcconfig"; path = "Target Support Files/Pods-KnittingYarnCalcPro/Pods-KnittingYarnCalcPro.debug.xcconfig"; sourceTree = "<group>"; };
-		8700E7822391FEF2001FA66C /* Pods_KnittingYarnCalcPro.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Pods_KnittingYarnCalcPro.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		87082A89224730B600D0E93C /* KnittingYarnCalc.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KnittingYarnCalc.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		87082A8A224730B700D0E93C /* KnittingYarnCalcFree-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "KnittingYarnCalcFree-Info.plist"; path = "/Users/deb/inqint/YarnRequirements/KnittingYarnCalcFree-Info.plist"; sourceTree = "<absolute>"; };
 		871FA46E22C8431F002BCF44 /* PersonalizedAdConsent.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = PersonalizedAdConsent.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8726BAF222C92D4200C79210 /* UnitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UnitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8726BAF622C92D4200C79210 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -167,17 +101,13 @@
 		8726BB2B22C92F0400C79210 /* GlovesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlovesTests.swift; sourceTree = "<group>"; };
 		8726BB2C22C92F0400C79210 /* PatternInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatternInfo.swift; sourceTree = "<group>"; };
 		8726BB2D22C92F0500C79210 /* BlanketTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlanketTests.swift; sourceTree = "<group>"; };
+		8734CE9C30BC015F0016D9A7 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		873A8CE01D46876800B3B287 /* UserDefaults.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserDefaults.swift; sourceTree = "<group>"; };
-		873E23E622C7E91F006345E6 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		873F64082247CC4A0090D727 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		873F640A2247D5D90090D727 /* AdController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AdController.swift; sourceTree = "<group>"; };
 		8750135922C832410092D8DF /* FirebaseCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = FirebaseCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8750135B22C832990092D8DF /* GoogleUtilities.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = GoogleUtilities.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8750135D22C832990092D8DF /* nanopb.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = nanopb.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8750A763243B8F3600885D97 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
 		8751890022DA512D00DB8E99 /* PersonalizedAdConsent.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = PersonalizedAdConsent.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		8752C6D7239447F000666A24 /* KnittingYarnCalcPro copy-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "KnittingYarnCalcPro copy-Info.plist"; path = "/Users/deb/inqint/YarnRequirements/KnittingYarnCalcPro copy-Info.plist"; sourceTree = "<absolute>"; };
-		8752C6DB23944C6600666A24 /* Pods_KnittingYarnCalcPro.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Pods_KnittingYarnCalcPro.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8763AA701CF2A8DD00E1B003 /* Project.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
 		8763AA721CF2AF3300E1B003 /* Mittens.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Mittens.swift; sourceTree = "<group>"; };
 		8763AA741CF2B90000E1B003 /* Sweater.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Sweater.swift; sourceTree = "<group>"; };
@@ -188,10 +118,6 @@
 		879F0CEA2482449300515AEE /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
 		879F0CEB2482449300515AEE /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
 		879F0CEC2482449300515AEE /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		879F0CEE248250BE00515AEE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Free.storyboard; sourceTree = "<group>"; };
-		879F0CF1248250CD00515AEE /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Free.strings; sourceTree = "<group>"; };
-		879F0CF3248250D600515AEE /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Free.strings; sourceTree = "<group>"; };
-		879F0CF5248250D700515AEE /* lv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = lv; path = lv.lproj/Free.strings; sourceTree = "<group>"; };
 		87A198D71D56717D00A9046E /* XCUIElement.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = XCUIElement.swift; sourceTree = "<group>"; };
 		87A23A6A1CED1A4A00E03F1F /* ProjectListController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProjectListController.swift; sourceTree = "<group>"; };
 		87A23A6C1CED3E2200E03F1F /* ProjectCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProjectCell.swift; sourceTree = "<group>"; };
@@ -244,21 +170,13 @@
 		87EFFB151D711BD700AAA422 /* lv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = lv; path = lv.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
 		87F4CCF822C7F3DC0066B7C3 /* KnittingYarnCalcUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KnittingYarnCalcUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		87F4CCFC22C7F3DC0066B7C3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		9742751D2073AEFE4AD8813A /* Pods_KnittingYarnCalcPro.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_KnittingYarnCalcPro.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		979E8A46C85CC9930F121975 /* Pods-KnittingYarnCalc.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KnittingYarnCalc.debug.xcconfig"; path = "Target Support Files/Pods-KnittingYarnCalc/Pods-KnittingYarnCalc.debug.xcconfig"; sourceTree = "<group>"; };
-		CFB5448BB4F8C5F93F0CA7FF /* Pods_KnittingYarnCalc.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_KnittingYarnCalc.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		D7729DF31C0C76AAB2A1E091 /* Pods-KnittingYarnCalcPro.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KnittingYarnCalcPro.release.xcconfig"; path = "Target Support Files/Pods-KnittingYarnCalcPro/Pods-KnittingYarnCalcPro.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8734CE9130BBB7D10016D9A7 /* KnittingYarnCalcCore */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = KnittingYarnCalcCore; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
-		87082A69224730B600D0E93C /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				55882010E0B544B000FC40E7 /* Pods_KnittingYarnCalc.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		8726BAEF22C92D4200C79210 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -286,15 +204,12 @@
 		18F31DD68DD659B225540344 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				8752C6DB23944C6600666A24 /* Pods_KnittingYarnCalcPro.framework */,
 				8751890022DA512D00DB8E99 /* PersonalizedAdConsent.framework */,
 				87DD14B922C92516004C4CC8 /* PersonalizedAdConsent.framework */,
 				871FA46E22C8431F002BCF44 /* PersonalizedAdConsent.framework */,
 				8750135B22C832990092D8DF /* GoogleUtilities.framework */,
 				8750135D22C832990092D8DF /* nanopb.framework */,
 				8750135922C832410092D8DF /* FirebaseCore.framework */,
-				CFB5448BB4F8C5F93F0CA7FF /* Pods_KnittingYarnCalc.framework */,
-				9742751D2073AEFE4AD8813A /* Pods_KnittingYarnCalcPro.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -316,17 +231,6 @@
 				8726BAF622C92D4200C79210 /* Info.plist */,
 			);
 			path = UnitTests;
-			sourceTree = "<group>";
-		};
-		873F64072247CC020090D727 /* KnittingYarnCalcFree */ = {
-			isa = PBXGroup;
-			children = (
-				873E23E622C7E91F006345E6 /* GoogleService-Info.plist */,
-				879F0CEF248250BE00515AEE /* Free.storyboard */,
-				873F640A2247D5D90090D727 /* AdController.swift */,
-				873F64082247CC4A0090D727 /* AppDelegate.swift */,
-			);
-			path = KnittingYarnCalcFree;
 			sourceTree = "<group>";
 		};
 		8788D2E61CFF8D4100432759 /* Project Controllers */ = {
@@ -357,15 +261,12 @@
 			children = (
 				8750A763243B8F3600885D97 /* Default-568h@2x.png */,
 				87DABA9D1CE7EBF4009DD3B1 /* KnittingYarnCalcPro */,
-				873F64072247CC020090D727 /* KnittingYarnCalcFree */,
 				87F4CCF922C7F3DC0066B7C3 /* KnittingYarnCalcUITests */,
 				8726BAF322C92D4200C79210 /* UnitTests */,
 				87DABA9C1CE7EBF4009DD3B1 /* Products */,
-				87082A8A224730B700D0E93C /* KnittingYarnCalcFree-Info.plist */,
-				EEE4B5BBF66A6FDFF6282E0F /* Pods */,
 				18F31DD68DD659B225540344 /* Frameworks */,
 				87E9515523935A5400ADA1CD /* Recovered References */,
-				8752C6D7239447F000666A24 /* KnittingYarnCalcPro copy-Info.plist */,
+				8734CE9130BBB7D10016D9A7 /* KnittingYarnCalcCore */,
 			);
 			sourceTree = "<group>";
 		};
@@ -397,6 +298,7 @@
 				8763AA7E1CF2F6E800E1B003 /* InfoController.swift */,
 				87D078EB1D58EB0400DFBC11 /* Colors.swift */,
 				87EFFA3B1D67C8A100AAA422 /* Localizations */,
+				8734CE9C30BC015F0016D9A7 /* SceneDelegate.swift */,
 			);
 			path = KnittingYarnCalcPro;
 			sourceTree = "<group>";
@@ -419,7 +321,6 @@
 		87E9515523935A5400ADA1CD /* Recovered References */ = {
 			isa = PBXGroup;
 			children = (
-				8700E7822391FEF2001FA66C /* Pods_KnittingYarnCalcPro.framework */,
 			);
 			name = "Recovered References";
 			sourceTree = "<group>";
@@ -463,40 +364,9 @@
 			path = KnittingYarnCalcUITests;
 			sourceTree = "<group>";
 		};
-		EEE4B5BBF66A6FDFF6282E0F /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				979E8A46C85CC9930F121975 /* Pods-KnittingYarnCalc.debug.xcconfig */,
-				13672F31DFCF8CC609D1A601 /* Pods-KnittingYarnCalc.release.xcconfig */,
-				46AE4BBCA9F5EF511EB39F5D /* Pods-KnittingYarnCalcPro.debug.xcconfig */,
-				D7729DF31C0C76AAB2A1E091 /* Pods-KnittingYarnCalcPro.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		87082A49224730B600D0E93C /* KnittingYarnCalc */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 87082A84224730B600D0E93C /* Build configuration list for PBXNativeTarget "KnittingYarnCalc" */;
-			buildPhases = (
-				A8E626BE4786128ACD47457F /* [CP] Check Pods Manifest.lock */,
-				87082A4A224730B600D0E93C /* Sources */,
-				87082A69224730B600D0E93C /* Frameworks */,
-				87082A6A224730B600D0E93C /* Resources */,
-				8700E7882391FF18001FA66C /* Embed Frameworks */,
-				419D9678638CE692067EB2AE /* [CP] Embed Pods Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = KnittingYarnCalc;
-			productName = YarnRequirements;
-			productReference = 87082A89224730B600D0E93C /* KnittingYarnCalc.app */;
-			productType = "com.apple.product-type.application";
-		};
 		8726BAF122C92D4200C79210 /* UnitTests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8726BAFB22C92D4200C79210 /* Build configuration list for PBXNativeTarget "UnitTests" */;
@@ -519,7 +389,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 87DABAC51CE7EBF4009DD3B1 /* Build configuration list for PBXNativeTarget "KnittingYarnCalcPro" */;
 			buildPhases = (
-				2525203354B92E7B159BD3CE /* [CP] Check Pods Manifest.lock */,
 				87DABA971CE7EBF4009DD3B1 /* Sources */,
 				87DABA981CE7EBF4009DD3B1 /* Frameworks */,
 				87DABA991CE7EBF4009DD3B1 /* Resources */,
@@ -557,15 +426,12 @@
 		87DABA931CE7EBF4009DD3B1 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
+				BuildIndependentTargetsInParallel = YES;
 				DefaultBuildSystemTypeForWorkspace = Original;
 				LastSwiftUpdateCheck = 1020;
-				LastUpgradeCheck = 1120;
+				LastUpgradeCheck = 2720;
 				ORGANIZATIONNAME = "The Inquisitive Introvert";
 				TargetAttributes = {
-					87082A49224730B600D0E93C = {
-						DevelopmentTeam = XZ8NRDZGBL;
-						LastSwiftMigration = 1020;
-					};
 					8726BAF122C92D4200C79210 = {
 						CreatedOnToolsVersion = 10.2.1;
 						DevelopmentTeam = XZ8NRDZGBL;
@@ -574,7 +440,6 @@
 					};
 					87DABA9A1CE7EBF4009DD3B1 = {
 						CreatedOnToolsVersion = 7.3.1;
-						DevelopmentTeam = XZ8NRDZGBL;
 						LastSwiftMigration = 1120;
 					};
 					87F4CCF722C7F3DC0066B7C3 = {
@@ -601,7 +466,6 @@
 			projectRoot = "";
 			targets = (
 				87DABA9A1CE7EBF4009DD3B1 /* KnittingYarnCalcPro */,
-				87082A49224730B600D0E93C /* KnittingYarnCalc */,
 				87F4CCF722C7F3DC0066B7C3 /* KnittingYarnCalcUITests */,
 				8726BAF122C92D4200C79210 /* UnitTests */,
 			);
@@ -609,39 +473,6 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		87082A6A224730B600D0E93C /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				87082A6B224730B600D0E93C /* Scarf-si.plist in Resources */,
-				87082A6C224730B600D0E93C /* Mittens-si.plist in Resources */,
-				879F0CED248250BE00515AEE /* Free.storyboard in Resources */,
-				87082A6D224730B600D0E93C /* Blanket-si.plist in Resources */,
-				87082A6E224730B600D0E93C /* LaunchScreen.storyboard in Resources */,
-				87082A6F224730B600D0E93C /* InfoPlist.strings in Resources */,
-				8769C0CB22C7AF6D000C2BCC /* Assets.xcassets in Resources */,
-				87082A70224730B600D0E93C /* Gloves-si.plist in Resources */,
-				87CF40A022A4B17A005C38D9 /* Main.storyboard in Resources */,
-				87082A71224730B600D0E93C /* Scarf-im.plist in Resources */,
-				87082A72224730B600D0E93C /* Socks-im.plist in Resources */,
-				873E23E822C7E91F006345E6 /* GoogleService-Info.plist in Resources */,
-				87082A73224730B600D0E93C /* Vest-si.plist in Resources */,
-				87082A75224730B600D0E93C /* Sweater-im.plist in Resources */,
-				87082A76224730B600D0E93C /* Tam-im.plist in Resources */,
-				87082A77224730B600D0E93C /* YarnWeight.plist in Resources */,
-				87082A78224730B600D0E93C /* Toque-im.plist in Resources */,
-				87082A79224730B600D0E93C /* Blanket-im.plist in Resources */,
-				87082A7A224730B600D0E93C /* Sweater-si.plist in Resources */,
-				87082A7B224730B600D0E93C /* Vest-im.plist in Resources */,
-				87082A7D224730B600D0E93C /* Localizable.strings in Resources */,
-				87082A7E224730B600D0E93C /* Socks-si.plist in Resources */,
-				87082A7F224730B600D0E93C /* Tam-si.plist in Resources */,
-				87082A81224730B600D0E93C /* Toque-si.plist in Resources */,
-				87082A82224730B600D0E93C /* Gloves-im.plist in Resources */,
-				87082A83224730B600D0E93C /* Mittens-im.plist in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		8726BAF022C92D4200C79210 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -689,110 +520,7 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		2525203354B92E7B159BD3CE /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-KnittingYarnCalcPro-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		419D9678638CE692067EB2AE /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-KnittingYarnCalc/Pods-KnittingYarnCalc-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/FBSDKCoreKit/FBSDKCoreKit.framework",
-				"${BUILT_PRODUCTS_DIR}/GoogleUtilities/GoogleUtilities.framework",
-				"${BUILT_PRODUCTS_DIR}/PersonalizedAdConsent/PersonalizedAdConsent.framework",
-				"${BUILT_PRODUCTS_DIR}/PromisesObjC/FBLPromises.framework",
-				"${BUILT_PRODUCTS_DIR}/nanopb/nanopb.framework",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/FBSDKCoreKit.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GoogleUtilities.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/PersonalizedAdConsent.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/FBLPromises.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/nanopb.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-KnittingYarnCalc/Pods-KnittingYarnCalc-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		A8E626BE4786128ACD47457F /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-KnittingYarnCalc-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
-		87082A4A224730B600D0E93C /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				87082A4B224730B600D0E93C /* UserDefaults.swift in Sources */,
-				87082A4D224730B600D0E93C /* WeightsController.swift in Sources */,
-				87C8D8B722AD69080074C673 /* DimensionCell.swift in Sources */,
-				87082A56224730B600D0E93C /* Socks.swift in Sources */,
-				87082A57224730B600D0E93C /* Hat.swift in Sources */,
-				87C8D8B422AD5E7F0074C673 /* ProjectController.swift in Sources */,
-				87082A58224730B600D0E93C /* ProjectCell.swift in Sources */,
-				873F640B2247D5D90090D727 /* AdController.swift in Sources */,
-				87082A59224730B600D0E93C /* YarnWeight.swift in Sources */,
-				87082A5A224730B600D0E93C /* WeightCell.swift in Sources */,
-				87C8D8C022AD91950074C673 /* Dimension.swift in Sources */,
-				87082A5B224730B600D0E93C /* KnittingNeedles.swift in Sources */,
-				87082A5C224730B600D0E93C /* Mittens.swift in Sources */,
-				87082A5D224730B600D0E93C /* Scarf.swift in Sources */,
-				87082A60224730B600D0E93C /* Colors.swift in Sources */,
-				873F64092247CC4A0090D727 /* AppDelegate.swift in Sources */,
-				87C8D8C322C2F24F0074C673 /* BallsDimension.swift in Sources */,
-				87082A61224730B600D0E93C /* Sweater.swift in Sources */,
-				87082A62224730B600D0E93C /* ProjectListController.swift in Sources */,
-				87C8D8BA22AD692E0074C673 /* NameImageCell.swift in Sources */,
-				87082A64224730B600D0E93C /* Project.swift in Sources */,
-				87082A66224730B600D0E93C /* InfoController.swift in Sources */,
-				87082A68224730B600D0E93C /* Vest.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		8726BAEE22C92D4200C79210 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -820,6 +548,7 @@
 				87DABA9F1CE7EBF4009DD3B1 /* AppDelegate.swift in Sources */,
 				87E536DE1CFBFB6E00BE9735 /* Socks.swift in Sources */,
 				87C8D8B322AD5E7F0074C673 /* ProjectController.swift in Sources */,
+				8734CE9D30BC015F0016D9A7 /* SceneDelegate.swift in Sources */,
 				87E536DB1CFBF9EE00BE9735 /* Hat.swift in Sources */,
 				87A23A6D1CED3E2200E03F1F /* ProjectCell.swift in Sources */,
 				87DABAD11CE821D1009DD3B1 /* YarnWeight.swift in Sources */,
@@ -864,17 +593,6 @@
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
-		879F0CEF248250BE00515AEE /* Free.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				879F0CEE248250BE00515AEE /* Base */,
-				879F0CF1248250CD00515AEE /* en */,
-				879F0CF3248250D600515AEE /* ru */,
-				879F0CF5248250D700515AEE /* lv */,
-			);
-			name = Free.storyboard;
-			sourceTree = "<group>";
-		};
 		87DABAA41CE7EBF4009DD3B1 /* Main.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
@@ -928,50 +646,6 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		87082A85224730B600D0E93C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 979E8A46C85CC9930F121975 /* Pods-KnittingYarnCalc.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-free";
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 17;
-				DEVELOPMENT_TEAM = XZ8NRDZGBL;
-				INFOPLIST_FILE = "$(SRCROOT)/KnittingYarnCalcFree-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.7;
-				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.yarncalcfree;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE = "";
-				SWIFT_OBJC_BRIDGING_HEADER = "KnittingYarnCalcFree/Knitting_Yarn_Calc_Free-header.h";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		87082A87224730B600D0E93C /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 13672F31DFCF8CC609D1A601 /* Pods-KnittingYarnCalc.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-free";
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 17;
-				DEVELOPMENT_TEAM = XZ8NRDZGBL;
-				INFOPLIST_FILE = "$(SRCROOT)/KnittingYarnCalcFree-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.7;
-				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.yarncalcfree;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE = "";
-				SWIFT_OBJC_BRIDGING_HEADER = "KnittingYarnCalcFree/Knitting_Yarn_Calc_Free-header.h";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
 		8726BAF922C92D4200C79210 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -983,11 +657,14 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = XZ8NRDZGBL;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = UnitTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1011,11 +688,14 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = XZ8NRDZGBL;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = UnitTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.inq.UnitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1049,6 +729,7 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
@@ -1057,8 +738,10 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = XZ8NRDZGBL;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -1078,6 +761,7 @@
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -1106,6 +790,7 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
@@ -1114,8 +799,10 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = XZ8NRDZGBL;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -1127,26 +814,30 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
 		87DABAC61CE7EBF4009DD3B1 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 46AE4BBCA9F5EF511EB39F5D /* Pods-KnittingYarnCalcPro.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-pro";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 13;
-				DEVELOPMENT_TEAM = XZ8NRDZGBL;
+				DEVELOPMENT_TEAM = THY96DZW58;
 				INFOPLIST_FILE = "$(SRCROOT)/KnittingYarnCalcPro/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.3;
 				ONLY_ACTIVE_ARCH = NO;
-				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.YarnRequirements;
+				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.Yarn;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
@@ -1157,18 +848,20 @@
 		};
 		87DABAC71CE7EBF4009DD3B1 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D7729DF31C0C76AAB2A1E091 /* Pods-KnittingYarnCalcPro.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-pro";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 13;
-				DEVELOPMENT_TEAM = XZ8NRDZGBL;
+				DEVELOPMENT_TEAM = THY96DZW58;
 				INFOPLIST_FILE = "$(SRCROOT)/KnittingYarnCalcPro/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.3;
-				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.YarnRequirements;
+				PRODUCT_BUNDLE_IDENTIFIER = com.inqint.Yarn;
 				PRODUCT_NAME = "KnittingYarnCalc Pro";
 				PROVISIONING_PROFILE = "";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
@@ -1187,11 +880,14 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = XZ8NRDZGBL;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = KnittingYarnCalcUITests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.inq.KnittingYarnCalcUITests;
@@ -1213,11 +909,14 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = XZ8NRDZGBL;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = KnittingYarnCalcUITests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.inq.KnittingYarnCalcUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1230,15 +929,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		87082A84224730B600D0E93C /* Build configuration list for PBXNativeTarget "KnittingYarnCalc" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				87082A85224730B600D0E93C /* Debug */,
-				87082A87224730B600D0E93C /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Debug;
-		};
 		8726BAFB22C92D4200C79210 /* Build configuration list for PBXNativeTarget "UnitTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
